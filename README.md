@@ -1,8 +1,6 @@
-# BMI Calculator - Oasis Infobyte Task 2
+# BMI Calculator - Oasis Infobyte Project 2
 
 A Python program that calculates Body Mass Index (BMI) from weight and height and shows the health category.
-
-Created by Alina - CS1619 Internship
 
 ## Features
 - Takes weight in kg and height in meters from user
